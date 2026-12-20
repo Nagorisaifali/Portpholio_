@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="3D illustration of a car with a price tag and trend chart">
+  <defs>
+    <linearGradient id="bg-car" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1e3a"/>
+      <stop offset="1" stop-color="#0a0f1c"/>
+    </linearGradient>
+    <radialGradient id="glow-car" cx="0.5" cy="0.55" r="0.6">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plat-car" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="blue-car" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="teal-car" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="paper-car" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe3ee"/>
+    </linearGradient>
+    <radialGradient id="orb-car" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg-car)"/>
+  <circle cx="300" cy="210" r="240" fill="url(#glow-car)"/>
+  <g stroke="#38bdf8" stroke-opacity="0.12">
+    <line x1="0" y1="310" x2="600" y2="310"/><line x1="0" y1="335" x2="600" y2="335"/>
+    <line x1="300" y1="290" x2="80" y2="360"/><line x1="300" y1="290" x2="520" y2="360"/><line x1="300" y1="290" x2="300" y2="360"/>
+  </g>
+  <!-- platform -->
+  <polygon points="300,190 470,265 300,340 130,265" fill="url(#plat-car)"/>
+  <polygon points="130,265 300,340 300,352 130,277" fill="#0f172a"/>
+  <polygon points="300,340 470,265 470,277 300,352" fill="#1e293b"/>
+  <polygon points="300,200 448,265 300,330 152,265" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+  
+  <ellipse cx="290" cy="276" rx="140" ry="16" fill="#000" opacity="0.35"/>
+  <path d="M160 262 q-6 -30 26 -36 l46 -8 q28 -38 76 -40 h50 q38 4 64 40 l22 4 q30 6 30 30 v10 z" fill="url(#blue-car)"/>
+  <path d="M244 216 q22 -28 62 -30 h14 v30 z" fill="#bfdbfe"/>
+  <path d="M330 186 h18 q28 4 48 30 h-66 z" fill="#bfdbfe"/>
+  <path d="M180 230 q80 -10 240 -6" stroke="#fff" stroke-opacity="0.4" stroke-width="3" fill="none"/>
+  <circle cx="215" cy="266" r="24" fill="#0f172a"/><circle cx="215" cy="266" r="10" fill="#94a3b8"/>
+  <circle cx="370" cy="266" r="24" fill="#0f172a"/><circle cx="370" cy="266" r="10" fill="#94a3b8"/>
+  <!-- price tag -->
+  <g transform="translate(400 70) rotate(12)">
+    <path d="M0 0 h110 l26 30 l-26 30 h-110 z" fill="#fbbf24"/>
+    <circle cx="116" cy="30" r="6" fill="#0f172a"/>
+    <text x="52" y="38" text-anchor="middle" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#0f172a">₹ 4.2L</text>
+  </g>
+  <!-- trend chart -->
+  <g transform="translate(90 60)">
+    <rect width="150" height="96" rx="14" fill="#111827" stroke="#334155"/>
+    <polyline points="16,76 46,60 72,66 100,40 132,22" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="132" cy="22" r="6" fill="#5eead4"/>
+  </g>
+  <!-- sparkles -->
+  <circle cx="70" cy="60" r="3" fill="#7dd3fc"/><circle cx="540" cy="80" r="2.5" fill="#5eead4"/>
+  <circle cx="520" cy="300" r="2" fill="#fbbf24"/><circle cx="90" cy="300" r="2" fill="#60a5fa"/>
+</svg>

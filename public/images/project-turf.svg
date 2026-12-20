@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="3D isometric illustration of a sports turf with a booking calendar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2a14"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.45" cy="0.55" r="0.6">
+      <stop offset="0" stop-color="#7bff7b" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#7bff7b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4fd65a"/>
+      <stop offset="1" stop-color="#22963a"/>
+    </linearGradient>
+    <linearGradient id="calTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b9c2da"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <circle cx="270" cy="210" r="240" fill="url(#glow)"/>
+
+  <!-- turf block (isometric) -->
+  <polygon points="250,110 470,210 250,310 30,210" fill="url(#grass)"/>
+  <polygon points="30,210 250,310 250,332 30,232" fill="#156b28"/>
+  <polygon points="250,310 470,210 470,232 250,332" fill="#1b8031"/>
+  <!-- stripes -->
+  <polygon points="250,110 294,130 74,230 30,210" fill="#ffffff" opacity="0.07"/>
+  <polygon points="338,150 382,170 162,270 118,250" fill="#ffffff" opacity="0.07"/>
+  <polygon points="426,190 470,210 250,310 206,290" fill="#ffffff" opacity="0.07"/>
+  <!-- field lines -->
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2.5">
+    <polygon points="250,126 440,212 250,296 60,212"/>
+    <line x1="155" y1="169" x2="345" y2="255"/>
+    <ellipse cx="250" cy="212" rx="44" ry="20"/>
+  </g>
+  <!-- goals -->
+  <g stroke="#ffffff" stroke-width="3" fill="none">
+    <path d="M100 172 v-26 l40 18 v26"/>
+    <path d="M360 258 v-26 l40 18 v26"/>
+  </g>
+  <!-- ball -->
+  <ellipse cx="262" cy="228" rx="12" ry="4" fill="#000" opacity="0.3"/>
+  <circle cx="258" cy="214" r="12" fill="url(#ball)"/>
+  <polygon points="258,208 263,212 261,218 255,218 253,212" fill="#1e293b"/>
+  <!-- floodlight -->
+  <rect x="458" y="80" width="6" height="140" fill="#94a3b8"/>
+  <rect x="440" y="66" width="42" height="18" rx="4" fill="#e2e8f0"/>
+  <polygon points="444,84 478,84 520,200 400,200" fill="#fffbcc" opacity="0.08"/>
+
+  <!-- calendar card -->
+  <g transform="translate(410 30) rotate(6)">
+    <rect width="150" height="130" rx="16" fill="#ffffff"/>
+    <rect width="150" height="36" rx="16" fill="url(#calTop)"/>
+    <rect y="20" width="150" height="16" fill="#0f766e"/>
+    <text x="75" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff">BOOK SLOT</text>
+    <g fill="#e2e8f0">
+      <rect x="14" y="48" width="26" height="20" rx="5"/><rect x="46" y="48" width="26" height="20" rx="5"/><rect x="78" y="48" width="26" height="20" rx="5"/><rect x="110" y="48" width="26" height="20" rx="5"/>
+      <rect x="14" y="74" width="26" height="20" rx="5"/><rect x="78" y="74" width="26" height="20" rx="5"/><rect x="110" y="74" width="26" height="20" rx="5"/>
+      <rect x="14" y="100" width="26" height="20" rx="5"/><rect x="46" y="100" width="26" height="20" rx="5"/><rect x="110" y="100" width="26" height="20" rx="5"/>
+    </g>
+    <rect x="46" y="74" width="26" height="20" rx="5" fill="#22963a"/>
+    <path d="M52 84 l5 5 l9 -10" stroke="#fff" stroke-width="3" fill="none"/>
+    <rect x="78" y="100" width="26" height="20" rx="5" fill="#2563eb"/>
+  </g>
+
+  <!-- admin dashboard chip -->
+  <g transform="translate(30 30)">
+    <rect width="140" height="70" rx="14" fill="#111827" stroke="#4fd65a" stroke-opacity="0.5"/>
+    <rect x="14" y="44" width="14" height="14" rx="3" fill="#4fd65a"/>
+    <rect x="34" y="34" width="14" height="24" rx="3" fill="#38bdf8"/>
+    <rect x="54" y="24" width="14" height="34" rx="3" fill="#60a5fa"/>
+    <rect x="74" y="38" width="14" height="20" rx="3" fill="#2dd4bf"/>
+    <rect x="14" y="12" width="70" height="7" rx="3" fill="#ffffff" opacity="0.7"/>
+    <circle cx="116" cy="36" r="14" fill="none" stroke="#4fd65a" stroke-width="6" stroke-dasharray="60 30"/>
+  </g>
+</svg>

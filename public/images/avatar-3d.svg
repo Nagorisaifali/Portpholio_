@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="3D illustration of a developer workstation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1e3a"/>
+      <stop offset="1" stop-color="#0a0f1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#273449"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1330"/>
+      <stop offset="1" stop-color="#121a42"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.25" stop-color="#38bdf8"/>
+      <stop offset="0.7" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </radialGradient>
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#4fb3ff"/>
+    </linearGradient>
+    <linearGradient id="pinkTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="500" height="500" rx="40" fill="url(#bg)"/>
+  <circle cx="250" cy="230" r="220" fill="url(#glow)"/>
+
+  <!-- isometric desk -->
+  <polygon points="250,300 420,385 250,470 80,385" fill="url(#top)"/>
+  <polygon points="80,385 250,470 250,490 80,405" fill="url(#left)"/>
+  <polygon points="250,470 420,385 420,405 250,490" fill="url(#right)"/>
+
+  <!-- monitor stand -->
+  <polygon points="236,372 264,372 270,392 230,392" fill="#0f172a"/>
+  <polygon points="244,330 256,330 258,374 242,374" fill="#273449"/>
+
+  <!-- monitor -->
+  <g>
+    <rect x="140" y="170" width="220" height="160" rx="12" fill="#334155"/>
+    <rect x="150" y="180" width="200" height="140" rx="8" fill="url(#screen)"/>
+    <!-- code lines -->
+    <g stroke-linecap="round" stroke-width="6">
+      <line x1="166" y1="200" x2="206" y2="200" stroke="#2dd4bf"/>
+      <line x1="214" y1="200" x2="282" y2="200" stroke="#38bdf8"/>
+      <line x1="182" y1="220" x2="232" y2="220" stroke="#60a5fa"/>
+      <line x1="240" y1="220" x2="320" y2="220" stroke="#fbbf24"/>
+      <line x1="182" y1="240" x2="262" y2="240" stroke="#38bdf8"/>
+      <line x1="198" y1="260" x2="246" y2="260" stroke="#10b981"/>
+      <line x1="254" y1="260" x2="300" y2="260" stroke="#2dd4bf"/>
+      <line x1="182" y1="280" x2="224" y2="280" stroke="#60a5fa"/>
+      <line x1="166" y1="300" x2="196" y2="300" stroke="#2dd4bf"/>
+    </g>
+    <rect x="150" y="180" width="200" height="40" rx="8" fill="#ffffff" opacity="0.05"/>
+  </g>
+
+  <!-- keyboard -->
+  <polygon points="190,400 290,400 310,420 170,420" fill="#334155"/>
+  <polygon points="170,420 310,420 310,426 170,426" fill="#0f172a"/>
+
+  <!-- coffee mug -->
+  <ellipse cx="370" cy="372" rx="16" ry="6" fill="#0f172a"/>
+  <rect x="354" y="342" width="32" height="30" rx="4" fill="#2dd4bf"/>
+  <ellipse cx="370" cy="342" rx="16" ry="6" fill="#99f6e4"/>
+  <ellipse cx="370" cy="342" rx="12" ry="4" fill="#5a2b1c"/>
+  <path d="M386 350 q12 0 12 10 q0 10 -12 10" fill="none" stroke="#2dd4bf" stroke-width="5"/>
+
+  <!-- floating orb with initials -->
+  <circle cx="250" cy="100" r="46" fill="url(#orb)"/>
+  <ellipse cx="236" cy="82" rx="16" ry="9" fill="#fff" opacity="0.5"/>
+  <text x="250" y="114" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="36" fill="#ffffff">SN</text>
+  <ellipse cx="250" cy="100" rx="78" ry="18" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.6" transform="rotate(-15 250 100)"/>
+
+  <!-- floating cube left -->
+  <g transform="translate(70 170)">
+    <polygon points="30,0 60,15 30,30 0,15" fill="url(#cubeTop)"/>
+    <polygon points="0,15 30,30 30,62 0,47" fill="#2e7fd6"/>
+    <polygon points="30,30 60,15 60,47 30,62" fill="#1f5fa8"/>
+  </g>
+  <!-- floating cube right -->
+  <g transform="translate(400 120)">
+    <polygon points="22,0 44,11 22,22 0,11" fill="url(#pinkTop)"/>
+    <polygon points="0,11 22,22 22,46 0,35" fill="#0f766e"/>
+    <polygon points="22,22 44,11 44,35 22,46" fill="#115e59"/>
+  </g>
+  <!-- small spheres -->
+  <circle cx="415" cy="260" r="12" fill="url(#orb)"/>
+  <circle cx="92" cy="290" r="8" fill="url(#orb)"/>
+  <circle cx="120" cy="110" r="5" fill="#fbbf24"/>
+  <circle cx="380" cy="60" r="4" fill="#38bdf8"/>
+</svg>

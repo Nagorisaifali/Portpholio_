@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="3D illustration of a shopping bag, clothing and a payment card">
+  <defs>
+    <linearGradient id="bg-shop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1e3a"/>
+      <stop offset="1" stop-color="#0a0f1c"/>
+    </linearGradient>
+    <radialGradient id="glow-shop" cx="0.5" cy="0.55" r="0.6">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plat-shop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="blue-shop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="teal-shop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="paper-shop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe3ee"/>
+    </linearGradient>
+    <radialGradient id="orb-shop" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg-shop)"/>
+  <circle cx="300" cy="210" r="240" fill="url(#glow-shop)"/>
+  <g stroke="#60a5fa" stroke-opacity="0.12">
+    <line x1="0" y1="310" x2="600" y2="310"/><line x1="0" y1="335" x2="600" y2="335"/>
+    <line x1="300" y1="290" x2="80" y2="360"/><line x1="300" y1="290" x2="520" y2="360"/><line x1="300" y1="290" x2="300" y2="360"/>
+  </g>
+  <!-- platform -->
+  <polygon points="300,190 470,265 300,340 130,265" fill="url(#plat-shop)"/>
+  <polygon points="130,265 300,340 300,352 130,277" fill="#0f172a"/>
+  <polygon points="300,340 470,265 470,277 300,352" fill="#1e293b"/>
+  <polygon points="300,200 448,265 300,330 152,265" fill="none" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1.5"/>
+  
+  <!-- shopping bag -->
+  <ellipse cx="270" cy="280" rx="80" ry="14" fill="#000" opacity="0.35"/>
+  <path d="M236 120 v-14 a34 34 0 0 1 68 0 v14" fill="none" stroke="#1e3a8a" stroke-width="8"/>
+  <polygon points="190,120 350,120 366,278 174,278" fill="url(#blue-shop)"/>
+  <polygon points="350,120 380,140 392,262 366,278" fill="#1d4ed8"/>
+  <rect x="230" y="170" width="80" height="44" rx="10" fill="#fff" opacity="0.2"/>
+  <text x="270" y="200" text-anchor="middle" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#fff">SALE</text>
+  <!-- t-shirt -->
+  <g transform="translate(400 60)">
+    <path d="M30 0 l20 10 q10 10 20 0 l20 -10 l30 24 l-16 22 l-14 -8 v66 h-80 v-66 l-14 8 l-16 -22 z" fill="url(#teal-shop)"/>
+    <path d="M50 10 q10 14 20 0" fill="none" stroke="#0f766e" stroke-width="3"/>
+  </g>
+  <!-- payment card -->
+  <g transform="translate(70 180) rotate(-10)">
+    <rect width="130" height="82" rx="12" fill="#1e293b" stroke="#475569"/>
+    <rect x="14" y="18" width="26" height="20" rx="4" fill="#fbbf24"/>
+    <g fill="#94a3b8"><rect x="14" y="52" width="24" height="7" rx="3"/><rect x="44" y="52" width="24" height="7" rx="3"/><rect x="74" y="52" width="24" height="7" rx="3"/></g>
+    <circle cx="104" cy="26" r="10" fill="#3b82f6"/><circle cx="116" cy="26" r="10" fill="#2dd4bf" opacity="0.85"/>
+  </g>
+  <!-- sparkles -->
+  <circle cx="70" cy="60" r="3" fill="#7dd3fc"/><circle cx="540" cy="80" r="2.5" fill="#5eead4"/>
+  <circle cx="520" cy="300" r="2" fill="#fbbf24"/><circle cx="90" cy="300" r="2" fill="#60a5fa"/>
+</svg>

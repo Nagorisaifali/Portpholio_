@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="3D illustration of a knowledge repository: database, documents and AI search">
+  <defs>
+    <linearGradient id="bg-knowledge-repo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1e3a"/>
+      <stop offset="1" stop-color="#0a0f1c"/>
+    </linearGradient>
+    <radialGradient id="glow-knowledge-repo" cx="0.5" cy="0.55" r="0.6">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plat-knowledge-repo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="blue-knowledge-repo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="teal-knowledge-repo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="paper-knowledge-repo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe3ee"/>
+    </linearGradient>
+    <radialGradient id="orb-knowledge-repo" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg-knowledge-repo)"/>
+  <circle cx="300" cy="210" r="240" fill="url(#glow-knowledge-repo)"/>
+  <g stroke="#38bdf8" stroke-opacity="0.12">
+    <line x1="0" y1="310" x2="600" y2="310"/><line x1="0" y1="335" x2="600" y2="335"/>
+    <line x1="300" y1="290" x2="80" y2="360"/><line x1="300" y1="290" x2="520" y2="360"/><line x1="300" y1="290" x2="300" y2="360"/>
+  </g>
+  <!-- platform -->
+  <polygon points="300,190 470,265 300,340 130,265" fill="url(#plat-knowledge-repo)"/>
+  <polygon points="130,265 300,340 300,352 130,277" fill="#0f172a"/>
+  <polygon points="300,340 470,265 470,277 300,352" fill="#1e293b"/>
+  <polygon points="300,200 448,265 300,330 152,265" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+  
+  <!-- database cylinder -->
+  <ellipse cx="250" cy="282" rx="58" ry="16" fill="#0b1220" opacity="0.5"/>
+  <path d="M192 170 v100 a58 16 0 0 0 116 0 v-100" fill="url(#blue-knowledge-repo)"/>
+  <ellipse cx="250" cy="236" rx="58" ry="16" fill="none" stroke="#93c5fd" stroke-opacity="0.6" stroke-width="2"/>
+  <ellipse cx="250" cy="203" rx="58" ry="16" fill="none" stroke="#93c5fd" stroke-opacity="0.6" stroke-width="2"/>
+  <ellipse cx="250" cy="170" rx="58" ry="16" fill="#93c5fd"/>
+  <circle cx="220" cy="220" r="4" fill="#5eead4"/><circle cx="220" cy="253" r="4" fill="#5eead4"/>
+  <!-- documents -->
+  <g transform="translate(330 120) rotate(8)">
+    <rect x="6" y="8" width="96" height="124" rx="10" fill="#000" opacity="0.3"/>
+    <rect width="96" height="124" rx="10" fill="url(#paper-knowledge-repo)"/>
+    <rect x="12" y="14" width="50" height="8" rx="4" fill="#1e293b"/>
+    <rect x="12" y="32" width="72" height="6" rx="3" fill="#94a3b8"/>
+    <rect x="12" y="44" width="66" height="6" rx="3" fill="#94a3b8"/>
+    <rect x="12" y="56" width="70" height="6" rx="3" fill="#94a3b8"/>
+    <rect x="12" y="74" width="72" height="30" rx="6" fill="url(#teal-knowledge-repo)"/>
+  </g>
+  <g transform="translate(350 96) rotate(-6)">
+    <rect width="80" height="40" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="40" y="26" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#e2e8f0">AUDIT</text>
+  </g>
+  <!-- magnifier -->
+  <g transform="translate(150 80)">
+    <circle cx="40" cy="40" r="30" fill="#0b1220" fill-opacity="0.6" stroke="#5eead4" stroke-width="8"/>
+    <circle cx="32" cy="32" r="9" fill="#ffffff" opacity="0.35"/>
+    <rect x="62" y="62" width="14" height="44" rx="7" fill="#5eead4" transform="rotate(-45 69 84)"/>
+  </g>
+  <!-- AI orb -->
+  <circle cx="470" cy="80" r="28" fill="url(#orb-knowledge-repo)"/>
+  <text x="470" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#fff">AI</text>
+  <path d="M442 92 Q 400 130 330 140" fill="none" stroke="#38bdf8" stroke-dasharray="5 6" stroke-width="2"/>
+  <!-- sparkles -->
+  <circle cx="70" cy="60" r="3" fill="#7dd3fc"/><circle cx="540" cy="80" r="2.5" fill="#5eead4"/>
+  <circle cx="520" cy="300" r="2" fill="#fbbf24"/><circle cx="90" cy="300" r="2" fill="#60a5fa"/>
+</svg>

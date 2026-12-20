@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="3D illustration of a film clapperboard, film reel and star rating">
+  <defs>
+    <linearGradient id="bg-cinepick" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1e3a"/>
+      <stop offset="1" stop-color="#0a0f1c"/>
+    </linearGradient>
+    <radialGradient id="glow-cinepick" cx="0.5" cy="0.55" r="0.6">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plat-cinepick" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="blue-cinepick" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="teal-cinepick" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="paper-cinepick" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe3ee"/>
+    </linearGradient>
+    <radialGradient id="orb-cinepick" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg-cinepick)"/>
+  <circle cx="300" cy="210" r="240" fill="url(#glow-cinepick)"/>
+  <g stroke="#60a5fa" stroke-opacity="0.12">
+    <line x1="0" y1="310" x2="600" y2="310"/><line x1="0" y1="335" x2="600" y2="335"/>
+    <line x1="300" y1="290" x2="80" y2="360"/><line x1="300" y1="290" x2="520" y2="360"/><line x1="300" y1="290" x2="300" y2="360"/>
+  </g>
+  <!-- platform -->
+  <polygon points="300,190 470,265 300,340 130,265" fill="url(#plat-cinepick)"/>
+  <polygon points="130,265 300,340 300,352 130,277" fill="#0f172a"/>
+  <polygon points="300,340 470,265 470,277 300,352" fill="#1e293b"/>
+  <polygon points="300,200 448,265 300,330 152,265" fill="none" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1.5"/>
+  
+  <!-- clapperboard -->
+  <g transform="translate(200 120)">
+    <rect x="8" y="12" width="180" height="120" rx="12" fill="#000" opacity="0.35"/>
+    <rect width="180" height="120" rx="12" fill="#1e293b"/>
+    <rect x="14" y="40" width="152" height="8" rx="4" fill="#475569"/>
+    <rect x="14" y="58" width="110" height="8" rx="4" fill="#475569"/>
+    <rect x="14" y="76" width="130" height="8" rx="4" fill="#475569"/>
+    <g transform="rotate(-14)">
+      <rect x="-6" y="-30" width="184" height="30" rx="6" fill="#e2e8f0"/>
+      <g fill="#1e293b"><polygon points="10,-30 34,-30 22,0 -2,0"/><polygon points="56,-30 80,-30 68,0 44,0"/><polygon points="102,-30 126,-30 114,0 90,0"/><polygon points="148,-30 172,-30 160,0 136,0"/></g>
+    </g>
+  </g>
+  <!-- film reel -->
+  <g transform="translate(450 110)">
+    <circle r="54" fill="url(#blue-cinepick)"/>
+    <circle r="12" fill="#0f172a"/>
+    <g fill="#0f172a"><circle cx="0" cy="-30" r="12"/><circle cx="28" cy="-9" r="12"/><circle cx="17" cy="25" r="12"/><circle cx="-17" cy="25" r="12"/><circle cx="-28" cy="-9" r="12"/></g>
+  </g>
+  <!-- popcorn -->
+  <g transform="translate(110 150)">
+    <polygon points="0,20 60,20 52,100 8,100" fill="#e2e8f0"/>
+    <g fill="#ef4444"><rect x="8" y="20" width="9" height="80"/><rect x="26" y="20" width="9" height="80"/><rect x="44" y="20" width="9" height="80"/></g>
+    <g fill="#fde68a"><circle cx="10" cy="16" r="11"/><circle cx="28" cy="10" r="12"/><circle cx="48" cy="15" r="11"/><circle cx="20" cy="2" r="9"/><circle cx="40" cy="0" r="9"/></g>
+  </g>
+  <!-- stars -->
+  <g transform="translate(330 50)" fill="#fbbf24">
+    <polygon transform="translate(0 0)" points="12,0 15,8 24,9 17,15 19,24 12,19 5,24 7,15 0,9 9,8" /><polygon transform="translate(30 0)" points="12,0 15,8 24,9 17,15 19,24 12,19 5,24 7,15 0,9 9,8" /><polygon transform="translate(60 0)" points="12,0 15,8 24,9 17,15 19,24 12,19 5,24 7,15 0,9 9,8" /><polygon transform="translate(90 0)" points="12,0 15,8 24,9 17,15 19,24 12,19 5,24 7,15 0,9 9,8" /><polygon transform="translate(120 0)" points="12,0 15,8 24,9 17,15 19,24 12,19 5,24 7,15 0,9 9,8" opacity="0.35"/>
+  </g>
+  <!-- sparkles -->
+  <circle cx="70" cy="60" r="3" fill="#7dd3fc"/><circle cx="540" cy="80" r="2.5" fill="#5eead4"/>
+  <circle cx="520" cy="300" r="2" fill="#fbbf24"/><circle cx="90" cy="300" r="2" fill="#60a5fa"/>
+</svg>

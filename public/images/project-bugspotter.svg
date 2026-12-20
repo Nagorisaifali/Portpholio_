@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="3D illustration of a code editor with a bug under a magnifier">
+  <defs>
+    <linearGradient id="bg-bugspotter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1e3a"/>
+      <stop offset="1" stop-color="#0a0f1c"/>
+    </linearGradient>
+    <radialGradient id="glow-bugspotter" cx="0.5" cy="0.55" r="0.6">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plat-bugspotter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="blue-bugspotter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="teal-bugspotter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="paper-bugspotter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe3ee"/>
+    </linearGradient>
+    <radialGradient id="orb-bugspotter" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg-bugspotter)"/>
+  <circle cx="300" cy="210" r="240" fill="url(#glow-bugspotter)"/>
+  <g stroke="#2dd4bf" stroke-opacity="0.12">
+    <line x1="0" y1="310" x2="600" y2="310"/><line x1="0" y1="335" x2="600" y2="335"/>
+    <line x1="300" y1="290" x2="80" y2="360"/><line x1="300" y1="290" x2="520" y2="360"/><line x1="300" y1="290" x2="300" y2="360"/>
+  </g>
+  <!-- platform -->
+  <polygon points="300,190 470,265 300,340 130,265" fill="url(#plat-bugspotter)"/>
+  <polygon points="130,265 300,340 300,352 130,277" fill="#0f172a"/>
+  <polygon points="300,340 470,265 470,277 300,352" fill="#1e293b"/>
+  <polygon points="300,200 448,265 300,330 152,265" fill="none" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.5"/>
+  
+  <g transform="translate(150 70)">
+    <rect x="8" y="12" width="270" height="180" rx="16" fill="#000" opacity="0.35"/>
+    <rect width="270" height="180" rx="16" fill="#111827" stroke="#334155"/>
+    <rect width="270" height="30" rx="16" fill="#1e293b"/>
+    <rect y="16" width="270" height="14" fill="#1e293b"/>
+    <circle cx="20" cy="15" r="5" fill="#ef4444"/><circle cx="38" cy="15" r="5" fill="#fbbf24"/><circle cx="56" cy="15" r="5" fill="#10b981"/>
+    <g stroke-linecap="round" stroke-width="7">
+      <line x1="22" y1="52" x2="62" y2="52" stroke="#60a5fa"/><line x1="72" y1="52" x2="150" y2="52" stroke="#5eead4"/>
+      <line x1="40" y1="74" x2="110" y2="74" stroke="#94a3b8"/><line x1="120" y1="74" x2="200" y2="74" stroke="#fbbf24"/>
+      <line x1="40" y1="96" x2="170" y2="96" stroke="#f87171"/>
+      <line x1="40" y1="118" x2="90" y2="118" stroke="#60a5fa"/><line x1="100" y1="118" x2="160" y2="118" stroke="#94a3b8"/>
+      <line x1="22" y1="140" x2="52" y2="140" stroke="#60a5fa"/>
+    </g>
+    <rect x="30" y="86" width="150" height="20" rx="4" fill="#f87171" opacity="0.15"/>
+  </g>
+  <!-- bug -->
+  <g transform="translate(410 150)">
+    <circle cx="40" cy="40" r="44" fill="#0b1220" fill-opacity="0.7" stroke="#2dd4bf" stroke-width="8"/>
+    <rect x="80" y="74" width="14" height="50" rx="7" fill="#2dd4bf" transform="rotate(-45 87 99)"/>
+    <ellipse cx="40" cy="44" rx="14" ry="18" fill="#ef4444"/>
+    <circle cx="40" cy="24" r="8" fill="#b91c1c"/>
+    <g stroke="#fca5a5" stroke-width="3"><line x1="26" y1="38" x2="14" y2="32"/><line x1="26" y1="48" x2="12" y2="50"/><line x1="54" y1="38" x2="66" y2="32"/><line x1="54" y1="48" x2="68" y2="50"/></g>
+    <line x1="40" y1="30" x2="40" y2="60" stroke="#7f1d1d" stroke-width="2"/>
+  </g>
+  <!-- AI fix badge -->
+  <g transform="translate(60 210)">
+    <rect width="120" height="44" rx="22" fill="url(#teal-bugspotter)"/>
+    <path d="M22 22 l8 8 l14 -16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <text x="78" y="28" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#fff">AI fix</text>
+  </g>
+  <!-- sparkles -->
+  <circle cx="70" cy="60" r="3" fill="#7dd3fc"/><circle cx="540" cy="80" r="2.5" fill="#5eead4"/>
+  <circle cx="520" cy="300" r="2" fill="#fbbf24"/><circle cx="90" cy="300" r="2" fill="#60a5fa"/>
+</svg>
